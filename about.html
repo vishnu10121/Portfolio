@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Vishnu Raj — Computer Science Engineering student at LPU, Ex-UX Bounty intern, education and experience.">
+    <title>About - Vishnu Portfolio</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+    <div class="about-backdrop" aria-hidden="true"></div>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo" onclick="window.location.href='index.html'" data-aos="zoom-in" data-aos-duration="900">
+                VISHNU <span>RAJ</span>
+            </div>
+            <div class="links">
+                <div class="link"><a href="index.html">Home</a></div>
+                <div class="link"><a href="about.html" class="active">About</a></div>
+                <div class="link"><a href="Skills.html">Skills</a></div>
+                <div class="link"><a href="project.html">Projects</a></div>
+                <div class="link"><a href="services.html">Certifications</a></div>
+                <div class="link"><a href="contact.html">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()" aria-label="Open menu"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="Skills.html">Skills</a>
+                <a href="project.html">Projects</a>
+                <a href="services.html">Certifications</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()" aria-label="Close menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section class="about-section">
+        <div class="about-container">
+
+            <!-- ABOUT HERO -->
+            <header class="about-hero" data-aos="fade-up" data-aos-duration="900">
+                <div class="about-hero-avatar">
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-photo">
+                        <img src="assets/vishnu-profile.jpg" alt="Vishnu Raj">
+                    </div>
+                </div>
+                <div class="about-hero-copy">
+                    <span class="about-eyebrow"><i class="fa-solid fa-user-astronaut"></i> Background &amp; Journey</span>
+                    <h1>About <span>Me</span></h1>
+                    <p class="about-subtitle">
+                        Computer Science Engineering student at Lovely Professional University · Ex-Software Development Intern at UX Bounty · Based in New Delhi.
+                    </p>
+                    <div class="about-pills">
+                        <span><i class="fa-solid fa-graduation-cap"></i> B.Tech CSE (2023–2027)</span>
+                        <span><i class="fa-solid fa-briefcase"></i> UX Bounty · Apollo Tyres</span>
+                        <span><i class="fa-solid fa-location-dot"></i> New Delhi, India</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- WHO I AM -->
+            <div class="who-box reveal-on-scroll">
+                <div class="section-label">
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span>Who I Am</span>
+                </div>
+                <p>
+                    Hello! I'm <span class="highlight">Vishnu Raj</span>, a Computer Science Engineering student at Lovely Professional University with a strong interest in software development and building impactful digital solutions. I enjoy transforming ideas into functional, user-friendly applications that solve real-world problems. My approach combines technical skills with a focus on usability and performance, allowing me to create applications that are both efficient and engaging.
+                </p>
+                <p>
+                    During my internship at <span class="highlight">UX Bounty</span>, I had the opportunity to work on a live project in collaboration with Apollo Tyres. In this role, I contributed to designing and developing user-centric solutions using tools such as Figma for UI/UX design, Flutter for cross-platform application development, and Firestore for backend data management. This experience helped me understand the complete development cycle, from designing intuitive interfaces to implementing scalable features, while working in a collaborative and deadline-driven environment.
+                </p>
+                <p>
+                    I am particularly interested in full-stack development and continuously work on enhancing my skills in modern web technologies and problem-solving. I am driven by curiosity and a desire to learn, and I actively seek opportunities to build innovative applications that deliver meaningful user experiences. My goal is to grow as a software developer and contribute to building scalable, high-quality solutions in a dynamic and challenging environment.
+                </p>
+            </div>
+
+            <!-- EDUCATION -->
+            <div class="about-block reveal-on-scroll">
+                <div class="block-heading">
+                    <span class="block-icon"><i class="fa-solid fa-school"></i></span>
+                    <h2>Education</h2>
+                </div>
+
+                <div class="edu-box">
+                    <article class="edu-item">
+                        <div class="edu-left">
+                            <h3>Lovely Professional University</h3>
+                            <p>Bachelor of Technology — Computer Science Engineering</p>
+                        </div>
+                        <div class="edu-right">
+                            <span class="edu-year">2023 – 2027</span>
+                            <p class="edu-score">CGPA: 7.36</p>
+                        </div>
+                    </article>
+
+                    <article class="edu-item">
+                        <div class="edu-left">
+                            <h3>Sahoday Senior Secondary School</h3>
+                            <p>Intermediate (Class XII)</p>
+                        </div>
+                        <div class="edu-right">
+                            <span class="edu-year">2022 – 2023</span>
+                            <p class="edu-score">70%</p>
+                        </div>
+                    </article>
+
+                    <article class="edu-item">
+                        <div class="edu-left">
+                            <h3>Sahoday Senior Secondary School</h3>
+                            <p>Matriculation (Class X)</p>
+                        </div>
+                        <div class="edu-right">
+                            <span class="edu-year">2020 – 2021</span>
+                            <p class="edu-score">78%</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- EXPERIENCE -->
+            <div class="about-block reveal-on-scroll">
+                <div class="block-heading">
+                    <span class="block-icon"><i class="fa-solid fa-briefcase"></i></span>
+                    <h2>Experience</h2>
+                </div>
+
+                <div class="exp-box">
+                    <article class="exp-item">
+                        <div class="exp-header">
+                            <div>
+                                <h3>UX Bounty</h3>
+                                <p class="exp-role">Software Development Intern</p>
+                            </div>
+                            <span class="exp-date">Jun 2025 – Sep 2025</span>
+                        </div>
+                        <ul>
+                            <li>Designed and implemented components of a ticketing system for a live enterprise project, contributing to a production-grade codebase and improving workflow organization.</li>
+                            <li>Built responsive features in Flutter with Firestore for real-time data handling and data-driven UI.</li>
+                            <li>Prototyped interfaces in Figma using Design Thinking to improve UI consistency across screens.</li>
+                            <li>Worked in an Agile team on requirement analysis, feature development, and iterative releases using Git version control.</li>
+                        </ul>
+                    </article>
+
+                    <article class="exp-item">
+                        <div class="exp-header">
+                            <div>
+                                <h3>CodeClause</h3>
+                                <p class="exp-role">Python Developer Intern</p>
+                            </div>
+                            <span class="exp-date">Jun 2024 – Jul 2024</span>
+                        </div>
+                        <ul>
+                            <li>Developed a typing speed calculator to measure words per minute (WPM).</li>
+                            <li>Built a voice recorder application using Python.</li>
+                            <li>Improved debugging and real-world problem-solving skills.</li>
+                        </ul>
+                    </article>
+
+                    <article class="exp-item">
+                        <div class="exp-header">
+                            <div>
+                                <h3>Encrytix</h3>
+                                <p class="exp-role">Software Developer Intern</p>
+                            </div>
+                            <span class="exp-date">Jul 2024</span>
+                        </div>
+                        <ul>
+                            <li>Developed a random number guessing game using C++.</li>
+                            <li>Built a calculator application for basic arithmetic operations.</li>
+                            <li>Strengthened understanding of algorithms and logic building.</li>
+                        </ul>
+                    </article>
+
+                    <article class="exp-item">
+                        <div class="exp-header">
+                            <div>
+                                <h3>Sankalp Education &amp; Social Welfare Trust</h3>
+                                <p class="exp-role">Volunteer</p>
+                            </div>
+                            <span class="exp-date">Jul 2024</span>
+                        </div>
+                        <ul>
+                            <li>Contributed 36+ hours towards education and community welfare initiatives.</li>
+                            <li>Supported activities for underprivileged students.</li>
+                            <li>Developed teamwork and communication skills.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+
+            <div class="about-cta reveal-on-scroll">
+                <a href="assets/Vishnu_Raj_CV.pdf" download="Vishnu_Raj_CV.pdf" class="cv-btn">
+                    <i class="fa-solid fa-file-arrow-down"></i>
+                    <span>Download CV</span>
+                </a>
+                <a href="contact.html" class="cv-btn cv-btn-outline">
+                    <i class="fa-regular fa-paper-plane"></i>
+                    <span>Get in Touch</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({ offset: 0, once: true });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

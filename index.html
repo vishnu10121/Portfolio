@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vishnu Raj — Computer Science Engineering student at LPU, Software Developer, and AI & ML enthusiast.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
+
+    <title>Vishnu Raj — Portfolio</title>
+</head>
+<body>
+    <div class="home-backdrop" aria-hidden="true"></div>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo" onclick="window.location.href='index.html'" data-aos="zoom-in" data-aos-duration="900">
+                VISHNU <span>RAJ</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="900" data-aos-delay="50"><a href="index.html" class="active">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="900" data-aos-delay="100"><a href="about.html">About</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="900" data-aos-delay="150"><a href="Skills.html">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="900" data-aos-delay="200"><a href="project.html">Projects</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="900" data-aos-delay="250"><a href="services.html">Certifications</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="900" data-aos-delay="300"><a href="contact.html">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()" aria-label="Open menu"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="Skills.html">Skills</a>
+                <a href="project.html">Projects</a>
+                <a href="services.html">Certifications</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()" aria-label="Close menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="home-main">
+        <section class="hero-section">
+            <div class="home-shell">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <div class="hero-badge" data-aos="fade-down" data-aos-duration="900">
+                            <span class="pulse-dot"></span>
+                            <span>CSE @ LPU · Ex-UX Bounty · New Delhi</span>
+                        </div>
+
+                        <h1 data-aos="fade-right" data-aos-duration="1000" data-aos-delay="100">
+                            Hey, I'm <span>Vishnu Raj</span>
+                        </h1>
+
+                        <div class="typewriter" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="200">
+                            I'm a <span class="typewriter-text"></span>
+                        </div>
+
+                        <p class="hero-bio" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+                            Final-year B.Tech Computer Science Engineering student at LPU and former Software Development Intern at UX Bounty.
+                            Skilled in Python, C++, SQL, Machine Learning (Scikit-learn, XGBoost), Generative AI (LLMs, RAG), and building clean, scalable software.
+                        </p>
+
+                        <div class="hero-cta-row" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                            <a href="about.html" class="cta-btn cta-primary">
+                                <span>About Me</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <a href="contact.html" class="cta-btn cta-secondary">
+                                <i class="fa-regular fa-paper-plane"></i>
+                                <span>Contact Me</span>
+                            </a>
+                            <a href="assets/Vishnu_Raj_CV.pdf" download="Vishnu_Raj_CV.pdf" class="cta-btn cta-secondary">
+                                <i class="fa-solid fa-file-arrow-down"></i>
+                                <span>Download CV</span>
+                            </a>
+                        </div>
+
+                        <div class="hero-socials" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">
+                            <a href="https://github.com/vishnu10121" target="_blank" rel="noopener noreferrer" aria-label="GitHub @vishnu10121">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/vishnu-raj-925132283/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:vishnuraj.40132@gmail.com" aria-label="Email Vishnu Raj">
+                                <i class="fa-solid fa-envelope"></i>
+                            </a>
+                            <a href="assets/Vishnu_Raj_CV.pdf" download="Vishnu_Raj_CV.pdf" aria-label="Download Resume PDF">
+                                <i class="fa-solid fa-file-pdf"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual" data-aos="zoom-in" data-aos-duration="1100" data-aos-delay="200">
+                        <div class="portrait-stage" id="portraitStage">
+                            <div class="portrait-ring" aria-hidden="true"></div>
+                            <div class="portrait-ring portrait-ring-inner" aria-hidden="true"></div>
+                            <div class="portrait-glow" aria-hidden="true"></div>
+
+                            <div class="float-chip chip-top" aria-hidden="true">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                <span>CSE @ LPU</span>
+                            </div>
+
+                            <div class="float-chip chip-mid" aria-hidden="true">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>New Delhi</span>
+                            </div>
+
+                            <div class="portrait-frame">
+                                <img src="assets/vishnu-profile.jpg" alt="Vishnu Raj portrait">
+                                <div class="portrait-caption">
+                                    <div>
+                                        <strong>Vishnu Raj</strong>
+                                        <span>Software Developer · AI Enthusiast</span>
+                                    </div>
+                                    <span class="caption-pill">he/him</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({ offset: 0, once: true });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

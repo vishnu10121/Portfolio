@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Technical skills of Vishnu Raj across Programming, Advanced Programming, Web Development, Technical Skills, and Data Frameworks.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="skills-page.css">
+
+    <title>Skills - Vishnu Portfolio</title>
+</head>
+<body>
+    <div class="skills-backdrop" aria-hidden="true"></div>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo" onclick="window.location.href='index.html'" data-aos="zoom-in" data-aos-duration="900">
+                VISHNU <span>RAJ</span>
+            </div>
+            <div class="links">
+                <div class="link"><a href="index.html">Home</a></div>
+                <div class="link"><a href="about.html">About</a></div>
+                <div class="link"><a href="Skills.html" class="active">Skills</a></div>
+                <div class="link"><a href="project.html">Projects</a></div>
+                <div class="link"><a href="services.html">Certifications</a></div>
+                <div class="link"><a href="contact.html">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()" aria-label="Open menu"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="Skills.html">Skills</a>
+                <a href="project.html">Projects</a>
+                <a href="services.html">Certifications</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()" aria-label="Close menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section class="skills-section">
+        <div class="skills-shell">
+
+            <header class="skills-heading" data-aos="fade-up" data-aos-duration="900">
+                <span class="skills-eyebrow"><i class="fa-solid fa-microchip"></i> Technical Toolkit</span>
+                <h1>My <span>Skills</span></h1>
+                <p>Core programming languages, web technologies, Linux environments, and data analytics frameworks I work with.</p>
+            </header>
+
+            <div class="skills-filters" id="skillsFilters" role="group" aria-label="Filter skill categories">
+                <button type="button" class="skill-filter-btn active" data-group="all">All Skills</button>
+                <button type="button" class="skill-filter-btn" data-group="programming">Programming</button>
+                <button type="button" class="skill-filter-btn" data-group="advanced">Advanced Programming</button>
+                <button type="button" class="skill-filter-btn" data-group="web">Web Development</button>
+                <button type="button" class="skill-filter-btn" data-group="technical">Technical Skills</button>
+                <button type="button" class="skill-filter-btn" data-group="frameworks">Frameworks</button>
+                <button type="button" class="skill-filter-btn" data-group="ai">AI, ML &amp; Databases</button>
+            </div>
+
+            <div class="skills-grid">
+
+                <!-- Programming Section -->
+                <article class="skills-category reveal-on-scroll" data-group="programming">
+                    <div class="category-head">
+                        <span class="category-icon"><i class="fa-solid fa-code"></i></span>
+                        <h2>Programming</h2>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">C</span>
+                                <span class="skill-level">70%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">C++</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">Java</span>
+                                <span class="skill-level">50%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="50%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-level">60%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="60%"></div></div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Advanced Programming Section -->
+                <article class="skills-category reveal-on-scroll" data-group="advanced">
+                    <div class="category-head">
+                        <span class="category-icon"><i class="fa-solid fa-terminal"></i></span>
+                        <h2>Advanced Programming</h2>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">C (Advanced)</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">C++ (Advanced)</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">Java (Advanced)</span>
+                                <span class="skill-level">40%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="40%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">Python (Advanced)</span>
+                                <span class="skill-level">50%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="50%"></div></div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Web Development Section -->
+                <article class="skills-category reveal-on-scroll" data-group="web">
+                    <div class="category-head">
+                        <span class="category-icon"><i class="fa-solid fa-globe"></i></span>
+                        <h2>Web Development</h2>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">HTML</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">CSS</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">CSS3 (Advanced)</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">C#</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Technical Skills Section -->
+                <article class="skills-category reveal-on-scroll" data-group="technical">
+                    <div class="category-head">
+                        <span class="category-icon"><i class="fa-brands fa-linux"></i></span>
+                        <h2>Technical Skills</h2>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">Linux</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">Kali Linux 2.0</span>
+                                <span class="skill-level">70%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">Kalli</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Frameworks Section -->
+                <article class="skills-category reveal-on-scroll" data-group="frameworks">
+                    <div class="category-head">
+                        <span class="category-icon"><i class="fa-solid fa-chart-simple"></i></span>
+                        <h2>Frameworks</h2>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">Matplotlib</span>
+                                <span class="skill-level">70%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">NumPy</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">Pandas</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">MS Excel</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">Power BI</span>
+                                <span class="skill-level">65%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="65%"></div></div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- AI, ML & Databases Section -->
+                <article class="skills-category reveal-on-scroll" data-group="ai">
+                    <div class="category-head">
+                        <span class="category-icon"><i class="fa-solid fa-brain"></i></span>
+                        <h2>AI, ML &amp; Databases</h2>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">Scikit-learn &amp; XGBoost</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">LLMs, RAG &amp; Prompt Engineering</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">SQL &amp; MySQL</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-top">
+                                <span class="skill-name">MongoDB &amp; FastAPI</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ offset: 0, once: true });
+
+        function fillSkillBars(container) {
+            container.querySelectorAll(".progress").forEach((bar) => {
+                const target = bar.dataset.width;
+                if (target) {
+                    requestAnimationFrame(() => {
+                        bar.style.width = target;
+                    });
+                }
+            });
+        }
+
+        const skillCards = document.querySelectorAll(".skills-category");
+        if ("IntersectionObserver" in window) {
+            const barObserver = new IntersectionObserver(
+                (entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            fillSkillBars(entry.target);
+                            barObserver.unobserve(entry.target);
+                        }
+                    });
+                },
+                { threshold: 0.15 }
+            );
+            skillCards.forEach((card) => barObserver.observe(card));
+        } else {
+            fillSkillBars(document);
+        }
+
+        document.getElementById("skillsFilters").addEventListener("click", (event) => {
+            const btn = event.target.closest(".skill-filter-btn");
+            if (!btn) return;
+
+            document.querySelectorAll(".skill-filter-btn").forEach((b) => {
+                b.classList.toggle("active", b === btn);
+            });
+
+            const group = btn.dataset.group;
+            skillCards.forEach((card) => {
+                const show = group === "all" || card.dataset.group === group;
+                card.hidden = !show;
+                if (show) {
+                    card.classList.add("is-visible");
+                    fillSkillBars(card);
+                }
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

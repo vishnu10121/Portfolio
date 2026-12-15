@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vishnu Raj's GitHub projects — AI tools, full-stack web apps, machine learning models, and data analytics dashboards.">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="project.css">
+
+    <title>Projects - Vishnu Raj</title>
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <div class="logo" onclick="window.location.href='index.html'"
+             data-aos="zoom-in" data-aos-duration="1500">
+            VISHNU <span>RAJ</span>
+        </div>
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="Skills.html">Skills</a>
+            <a href="project.html" class="active">Projects</a>
+            <a href="services.html">Certifications</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+    </div>
+    <div class="dropdown">
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="Skills.html">Skills</a>
+            <a href="project.html">Projects</a>
+            <a href="services.html">Certifications</a>
+            <a href="contact.html">Contact</a>
+            <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+        </div>
+    </div>
+</nav>
+
+<section class="projects-section">
+    <div class="projects-container">
+
+        <div class="project-heading">
+            <div class="project-heading-copy">
+                <span class="project-eyebrow"><img src="assets/vishnu-profile.jpg" alt="Vishnu Raj" class="eyebrow-avatar"> @vishnu10121 · Selected Work</span>
+                <h1>Projects built with <span>purpose.</span></h1>
+                <p>AI-powered developer tools, full-stack web applications, machine learning predictors, and data analytics dashboards.</p>
+                <div class="project-actions">
+                    <a class="github-profile-link" href="https://github.com/vishnu10121" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i>
+                        <span>GitHub Profile</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <div class="project-stats-pills">
+                        <span class="project-count" id="projectCount">Loading projects...</span>
+                        <span class="project-count project-live-count" id="liveCount"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-orbit" aria-hidden="true">
+                <div class="orbit-ring orbit-ring-one"></div>
+                <div class="orbit-ring orbit-ring-two"></div>
+                <div class="orbit-core orbit-core-photo">
+                    <img src="assets/vishnu-profile.jpg" alt="Vishnu Raj">
+                </div>
+                <span class="orbit-dot orbit-dot-one"></span>
+                <span class="orbit-dot orbit-dot-two"></span>
+            </div>
+        </div>
+
+        <div class="project-controls">
+            <div class="project-filters" id="projectFilters" role="group" aria-label="Filter projects by category">
+                <button type="button" class="filter-btn active" data-category="All">All Projects</button>
+                <button type="button" class="filter-btn" data-category="AI & ML">AI &amp; ML</button>
+                <button type="button" class="filter-btn" data-category="Web & Apps">Web &amp; Apps</button>
+                <button type="button" class="filter-btn" data-category="Data & Analytics">Data &amp; Analytics</button>
+                <button type="button" class="filter-btn" data-category="Games & Puzzles">Games &amp; Puzzles</button>
+            </div>
+
+            <div class="project-search-wrap">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <input
+                    type="search"
+                    id="projectSearch"
+                    class="project-search"
+                    placeholder="Search by project, tech, or keyword..."
+                    aria-label="Search projects"
+                    autocomplete="off"
+                >
+            </div>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid" aria-live="polite">
+            <p class="project-status">Loading projects from GitHub...</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECT DETAILS MODAL -->
+<div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-content">
+        <button type="button" class="close-btn" onclick="closeModal()" aria-label="Close project details">&times;</button>
+
+        <div class="modal-visual" id="modalVisual"></div>
+        <div class="modal-author-row">
+            <div class="project-author">
+                <img src="assets/vishnu-profile.jpg" alt="Vishnu Raj" class="author-avatar">
+                <span>Vishnu Raj <em>@vishnu10121</em></span>
+            </div>
+            <span class="modal-kicker" id="modalKicker">GitHub Project</span>
+        </div>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+
+        <div class="modal-meta-grid">
+            <div class="modal-meta-item">
+                <span class="meta-label">Primary Stack</span>
+                <span class="meta-value" id="modalTech"></span>
+            </div>
+            <div class="modal-meta-item">
+                <span class="meta-label">Category</span>
+                <span class="meta-value" id="modalCategory"></span>
+            </div>
+            <div class="modal-meta-item">
+                <span class="meta-label">Updated</span>
+                <span class="meta-value" id="modalUpdated"></span>
+            </div>
+        </div>
+
+        <div class="modal-tags" id="modalTags"></div>
+
+        <div class="modal-actions">
+            <a id="modalDemoLink" class="project-btn project-btn-primary" target="_blank" rel="noopener noreferrer" hidden>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <span>Live Demo</span>
+            </a>
+            <a id="modalLink" class="project-btn project-btn-secondary" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i>
+                <span>View on GitHub</span>
+            </a>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script src="project.js"></script>
+</body>
+</html>

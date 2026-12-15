@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vishnu Raj's latest GitHub projects, software engineering work, and technical skills.">
+  <title>Vishnu Raj — GitHub Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Vishnu Raj home">
+      <span class="brand-mark">VR</span>
+      <span>Vishnu Raj</span>
+    </a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a class="github-link" href="https://github.com/vishnu10121" target="_blank" rel="noreferrer">
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> Available for opportunities</div>
+        <h1 id="hero-title">I build useful things with <span>code.</span></h1>
+        <p class="hero-text">
+          Computer Science student focused on full-stack development, machine learning,
+          data analytics, and practical AI products.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore projects <span>↓</span></a>
+          <a class="button button-secondary" href="https://github.com/vishnu10121" target="_blank" rel="noreferrer">
+            View GitHub
+          </a>
+        </div>
+        <div class="hero-meta">
+          <div><strong id="repo-count">26</strong><span>Public repositories</span></div>
+          <div><strong>AI + Data</strong><span>Core interests</span></div>
+          <div><strong>India</strong><span>Based in New Delhi</span></div>
+        </div>
+      </div>
+
+      <aside class="profile-card" aria-label="GitHub profile summary">
+        <div class="profile-top">
+          <div class="avatar">VR</div>
+          <div>
+            <span class="profile-label">GitHub profile</span>
+            <h2>@vishnu10121</h2>
+          </div>
+        </div>
+        <p>Turning data into decisions, one insight at a time.</p>
+        <div class="profile-stats">
+          <span><b id="profile-repos">26</b> repositories</span>
+          <span><b>2026</b> active year</span>
+        </div>
+        <a href="https://github.com/vishnu10121" target="_blank" rel="noreferrer">Open profile <span>↗</span></a>
+      </aside>
+    </section>
+
+    <section class="projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Latest work</span>
+          <h2 id="projects-title">Projects from GitHub</h2>
+        </div>
+        <div class="live-label"><span class="status-dot"></span> Live repository feed</div>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter active" type="button" data-filter="all">All</button>
+        <button class="filter" type="button" data-filter="Python">Python</button>
+        <button class="filter" type="button" data-filter="JavaScript">JavaScript</button>
+        <button class="filter" type="button" data-filter="HTML">HTML</button>
+        <button class="filter" type="button" data-filter="CSS">CSS</button>
+      </div>
+
+      <div class="project-grid" id="project-grid" aria-live="polite">
+        <div class="loading-card">Loading latest repositories…</div>
+      </div>
+      <p class="feed-error" id="feed-error" hidden>
+        Live GitHub data is unavailable. Showing the latest bundled projects.
+      </p>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div>
+        <span class="section-kicker">About me</span>
+        <h2 id="about-title">Curious by nature.<br>Builder by habit.</h2>
+      </div>
+      <div class="about-copy">
+        <p>
+          I enjoy turning complex ideas into clear, working products. My work spans
+          web interfaces, machine learning models, data dashboards, and AI-powered tools.
+        </p>
+        <p>
+          I am currently learning advanced machine learning, deep learning, LLMs,
+          RAG, prompt engineering, and production-grade AI deployment.
+        </p>
+      </div>
+    </section>
+
+    <section class="skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Toolkit</span>
+          <h2 id="skills-title">Skills & technologies</h2>
+        </div>
+      </div>
+      <div class="skill-list">
+        <span>Python</span><span>JavaScript</span><span>HTML & CSS</span>
+        <span>Data Analytics</span><span>Machine Learning</span><span>NumPy</span>
+        <span>Pandas</span><span>Scikit-learn</span><span>Streamlit</span>
+        <span>TensorFlow</span><span>PyTorch</span><span>Git & GitHub</span>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div>
+        <span class="section-kicker">Let's work together</span>
+        <h2>Have an idea?<br>Let's build it.</h2>
+      </div>
+      <a class="button button-primary" href="mailto:vishnuraj.40132@gmail.com">Send an email <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed and built by Vishnu Raj.</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

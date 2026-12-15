@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Vishnu Raj — Reach out for software engineering, AI/ML projects, internships, or collaborations.">
+    <title>Contact - Vishnu Portfolio</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <div class="contact-backdrop" aria-hidden="true"></div>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo" onclick="window.location.href='index.html'" data-aos="zoom-in" data-aos-duration="900">
+                VISHNU <span>RAJ</span>
+            </div>
+            <div class="links">
+                <div class="link"><a href="index.html">Home</a></div>
+                <div class="link"><a href="about.html">About</a></div>
+                <div class="link"><a href="Skills.html">Skills</a></div>
+                <div class="link"><a href="project.html">Projects</a></div>
+                <div class="link"><a href="services.html">Certifications</a></div>
+                <div class="link"><a href="contact.html" class="active">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()" aria-label="Open menu"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="Skills.html">Skills</a>
+                <a href="project.html">Projects</a>
+                <a href="services.html">Certifications</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()" aria-label="Close menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section class="contact-section">
+        <div class="contact-shell">
+            <div class="contact-layout">
+
+                <!-- LEFT: CONNECT HUB -->
+                <aside class="contact-info-panel" data-aos="fade-right" data-aos-duration="900">
+                    <div class="contact-profile-pill">
+                        <img src="assets/vishnu-profile.jpg" alt="Vishnu Raj">
+                        <div>
+                            <strong>Vishnu Raj</strong>
+                            <span><i class="status-dot"></i> Available for opportunities</span>
+                        </div>
+                    </div>
+
+                    <span class="contact-eyebrow">Get In Touch</span>
+                    <h1>Let's start a <span>conversation.</span></h1>
+                    <p class="contact-lead">
+                        Whether you have a software role, AI/ML idea, project collaboration, or just want to connect — drop a message and I'll get back to you soon.
+                    </p>
+
+                    <div class="contact-channels">
+                        <div class="channel-card">
+                            <span class="channel-icon"><i class="fa-solid fa-envelope"></i></span>
+                            <div class="channel-copy">
+                                <span class="channel-label">Email</span>
+                                <a href="mailto:vishnuraj.40132@gmail.com">vishnuraj.40132@gmail.com</a>
+                            </div>
+                            <button type="button" class="copy-email-btn" id="copyEmailBtn" aria-label="Copy email address">
+                                <i class="fa-regular fa-copy"></i>
+                                <span>Copy</span>
+                            </button>
+                        </div>
+
+                        <div class="channel-card">
+                            <span class="channel-icon"><i class="fa-solid fa-phone"></i></span>
+                            <div class="channel-copy">
+                                <span class="channel-label">Phone</span>
+                                <a href="tel:+919625317557">+91 9625317557</a>
+                            </div>
+                        </div>
+
+                        <div class="channel-card">
+                            <span class="channel-icon"><i class="fa-solid fa-location-dot"></i></span>
+                            <div class="channel-copy">
+                                <span class="channel-label">Location</span>
+                                <strong>New Delhi, India</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="topic-picker">
+                        <span class="topic-label">Quick Topic (optional)</span>
+                        <div class="topic-chips" id="topicChips">
+                            <button type="button" class="topic-chip active" data-topic="Internship / SWE Role">Internship / Role</button>
+                            <button type="button" class="topic-chip" data-topic="Project Collaboration">Collaboration</button>
+                            <button type="button" class="topic-chip" data-topic="AI / Web Development Inquiry">AI / Web Project</button>
+                            <button type="button" class="topic-chip" data-topic="General Inquiry">Just Saying Hi</button>
+                        </div>
+                    </div>
+
+                    <div class="contact-social-row">
+                        <a href="https://github.com/vishnu10121" target="_blank" rel="noopener noreferrer" aria-label="GitHub @vishnu10121">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/vishnu-raj-925132283/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="assets/Vishnu_Raj_CV.pdf" download="Vishnu_Raj_CV.pdf">
+                            <i class="fa-solid fa-file-arrow-down"></i>
+                            <span>Resume</span>
+                        </a>
+                    </div>
+                </aside>
+
+                <!-- RIGHT: MESSAGE FORM -->
+                <div class="contact-form-panel" data-aos="fade-left" data-aos-duration="900">
+                    <div class="form-panel-head">
+                        <h2>Send a Message</h2>
+                        <p>Fill out the details below and it goes straight to my inbox.</p>
+                    </div>
+
+                    <form action="https://formsubmit.co/vishnuraj.40132@gmail.com" method="POST" class="contact-form" id="contactForm">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_subject" id="hiddenSubject" value="Portfolio Contact: Internship / SWE Role">
+
+                        <div class="form-row">
+                            <div class="input-box">
+                                <label for="name">Your Name</label>
+                                <div class="input-wrap">
+                                    <i class="fa-regular fa-user"></i>
+                                    <input type="text" id="name" name="name" placeholder="Vishnu Raj" required>
+                                </div>
+                            </div>
+
+                            <div class="input-box">
+                                <label for="email">Email Address</label>
+                                <div class="input-wrap">
+                                    <i class="fa-regular fa-envelope"></i>
+                                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="input-box">
+                                <label for="country">Country</label>
+                                <div class="input-wrap">
+                                    <i class="fa-solid fa-earth-asia"></i>
+                                    <select id="country" name="country" required>
+                                        <option value="" disabled selected>Select country</option>
+                                        <option value="IN|+91">India (+91)</option>
+                                        <option value="US|+1">United States (+1)</option>
+                                        <option value="GB|+44">United Kingdom (+44)</option>
+                                        <option value="BD|+880">Bangladesh (+880)</option>
+                                        <option value="OTHER|+">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="input-box">
+                                <label for="number">Mobile Number</label>
+                                <div class="input-wrap">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <input type="tel" id="number" name="number" placeholder="+91 9876543210" required>
+                                </div>
+                                <span id="number-error" class="field-error">Enter a valid 10–15 digit phone number</span>
+                            </div>
+                        </div>
+
+                        <div class="input-box full">
+                            <div class="label-between">
+                                <label for="message">Message</label>
+                                <span id="word-count" class="char-count">0/500</span>
+                            </div>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project, role, or idea..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ offset: 0, once: true });
+
+        // Copy Email
+        const copyBtn = document.getElementById("copyEmailBtn");
+        copyBtn.addEventListener("click", async () => {
+            const email = "vishnuraj.40132@gmail.com";
+            try {
+                await navigator.clipboard.writeText(email);
+            } catch (_) {
+                // Fallback ignored if clipboard blocked
+            }
+            const label = copyBtn.querySelector("span");
+            label.textContent = "Copied!";
+            copyBtn.classList.add("copied");
+            setTimeout(() => {
+                label.textContent = "Copy";
+                copyBtn.classList.remove("copied");
+            }, 1800);
+        });
+
+        // Topic chips update hidden subject
+        const topicChips = document.getElementById("topicChips");
+        const hiddenSubject = document.getElementById("hiddenSubject");
+        topicChips.addEventListener("click", (event) => {
+            const chip = event.target.closest(".topic-chip");
+            if (!chip) return;
+            topicChips.querySelectorAll(".topic-chip").forEach((c) => c.classList.toggle("active", c === chip));
+            hiddenSubject.value = `Portfolio Contact: ${chip.dataset.topic}`;
+        });
+
+        // Country code auto-prefix
+        document.getElementById("country").addEventListener("change", function () {
+            const code = this.value.split("|")[1];
+            const number = document.getElementById("number");
+            if (code && !number.value.startsWith(code)) {
+                number.value = code;
+            }
+        });
+
+        // Character counter
+        document.getElementById("message").addEventListener("input", function () {
+            const max = 500;
+            if (this.value.length > max) {
+                this.value = this.value.substring(0, max);
+            }
+            document.getElementById("word-count").textContent = `${this.value.length}/${max}`;
+        });
+
+        // Phone validation
+        const numberInput = document.getElementById("number");
+        const numberError = document.getElementById("number-error");
+
+        numberInput.addEventListener("input", function () {
+            const cleaned = this.value.replace(/[^\d+\s]/g, "");
+            this.value = cleaned;
+            const digits = cleaned.replace(/\D/g, "");
+            const valid = digits.length === 0 || (digits.length >= 10 && digits.length <= 15);
+            numberError.style.display = valid ? "none" : "block";
+        });
+
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            const digits = numberInput.value.replace(/\D/g, "");
+            if (digits.length < 10 || digits.length > 15) {
+                numberError.style.display = "block";
+                numberInput.focus();
+                e.preventDefault();
+            }
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
