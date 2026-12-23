@@ -16,6 +16,375 @@ body {
     flex-direction: column;
 }
 
+.portfolio-intro[hidden] {
+    display: none;
+}
+
+.portfolio-intro {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    padding: 24px;
+    background:
+        radial-gradient(circle at 50% 62%, rgba(52, 199, 89, 0.18), transparent 34%),
+        #040705;
+}
+
+.portfolio-intro::before {
+    position: absolute;
+    inset: 0;
+    content: "";
+    background-image:
+        linear-gradient(rgba(52, 199, 89, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(52, 199, 89, 0.035) 1px, transparent 1px);
+    background-size: 42px 42px;
+    mask-image: radial-gradient(circle at center, black, transparent 82%);
+}
+
+body.intro-active {
+    overflow: hidden;
+}
+
+.intro-content {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 680px);
+    text-align: center;
+}
+
+.intro-eyebrow {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #34c759;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+
+.intro-content h1 {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(2rem, 7vw, 3.8rem);
+    line-height: 1.12;
+    animation: introTitleIn 0.65s ease-out both;
+}
+
+.intro-content h1 span {
+    display: block;
+    color: #34c759;
+    text-shadow: 0 0 24px rgba(52, 199, 89, 0.32);
+}
+
+.intro-caption {
+    margin: 14px 0 0;
+    color: #9ce2b6;
+    font-size: clamp(0.9rem, 2.5vw, 1.05rem);
+}
+
+.intro-flight {
+    position: relative;
+    width: min(270px, 82vw);
+    height: 210px;
+    margin: 8px auto 0;
+}
+
+.intro-countdown {
+    position: absolute;
+    top: 8px;
+    right: 0;
+    left: 0;
+    z-index: 4;
+    color: #b7f0ca;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-align: center;
+    text-shadow: 0 0 12px rgba(52, 199, 89, 0.55);
+}
+
+.intro-countdown::after {
+    content: "SYSTEMS CHECK";
+    animation: launchCountdown 5.2s steps(1, end) both;
+}
+
+.intro-runway {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 100%;
+    height: 140px;
+    overflow: hidden;
+    clip-path: polygon(43% 0, 57% 0, 100% 100%, 0 100%);
+    background: linear-gradient(180deg, rgba(52, 199, 89, 0.06), rgba(52, 199, 89, 0.18));
+    transform: translateX(-50%);
+    animation: runwayGlow 5.2s ease-in both;
+}
+
+.intro-runway-lights {
+    position: absolute;
+    top: 10px;
+    bottom: 8px;
+    width: 4px;
+    border-radius: 99px;
+    background: repeating-linear-gradient(
+        to bottom,
+        rgba(220, 255, 231, 0.9) 0 4px,
+        transparent 4px 16px
+    );
+    box-shadow: 0 0 8px rgba(52, 199, 89, 0.75);
+    opacity: 0.65;
+}
+
+.intro-runway-lights-left {
+    left: 42%;
+}
+
+.intro-runway-lights-right {
+    right: 42%;
+}
+
+.intro-runway-centerline {
+    position: absolute;
+    top: 7px;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    background: repeating-linear-gradient(
+        to bottom,
+        rgba(220, 255, 231, 0.85) 0 6px,
+        transparent 6px 18px
+    );
+    opacity: 0.72;
+    transform: translateX(-50%);
+}
+
+.intro-pad {
+    position: absolute;
+    bottom: 68px;
+    left: 36%;
+    z-index: 1;
+    width: 28%;
+    height: 10px;
+    border: 1px solid rgba(156, 226, 182, 0.85);
+    border-radius: 50%;
+    background: rgba(52, 199, 89, 0.22);
+    box-shadow: 0 0 14px rgba(52, 199, 89, 0.78);
+}
+
+.intro-smoke {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.intro-smoke span {
+    position: absolute;
+    top: 130px;
+    left: 50%;
+    width: 34px;
+    height: 24px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse, rgba(218, 237, 224, 0.7), rgba(114, 139, 120, 0.16) 70%, transparent);
+    filter: blur(5px);
+    opacity: 0;
+    animation: launchSmoke 5.2s ease-out both;
+}
+
+.intro-smoke span:nth-child(1) {
+    --smoke-x: -26px;
+}
+
+.intro-smoke span:nth-child(2) {
+    --smoke-x: 0px;
+    animation-delay: 0.08s;
+}
+
+.intro-smoke span:nth-child(3) {
+    --smoke-x: 26px;
+    animation-delay: 0.16s;
+}
+
+.intro-rocket {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    z-index: 2;
+    display: grid;
+    width: 52px;
+    height: 44px;
+    place-items: center;
+    animation: rocketLandAndLaunch 5.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) both;
+}
+
+.intro-rocket i {
+    color: #e8fff0;
+    font-size: 2.65rem;
+    filter: drop-shadow(0 0 14px rgba(52, 199, 89, 0.65));
+}
+
+.intro-flame {
+    position: absolute;
+    top: 36px;
+    left: 50%;
+    width: 9px;
+    height: 28px;
+    border-radius: 50%;
+    background: linear-gradient(#fff5b8, #ff9a3c 55%, rgba(255, 91, 46, 0.12));
+    filter: drop-shadow(0 0 8px rgba(255, 154, 60, 0.85));
+    opacity: 0;
+    transform: translateX(-50%);
+    transform-origin: top;
+    animation: rocketFlame 5.2s ease-in both;
+}
+
+.portfolio-intro.is-exiting {
+    pointer-events: none;
+    animation: introFadeOut 0.55s ease forwards;
+}
+
+@keyframes introTitleIn {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes rocketLandAndLaunch {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -100vh) rotate(-18deg);
+    }
+    8% {
+        opacity: 1;
+    }
+    26%, 30% {
+        transform: translate(-50%, 88px) rotate(0);
+    }
+    34% {
+        transform: translate(-50%, 80px) rotate(0);
+    }
+    38%, 54% {
+        transform: translate(-50%, 88px) rotate(0);
+    }
+    58% {
+        transform: translate(-50%, 84px) rotate(-2deg);
+    }
+    62% {
+        transform: translate(-50%, 88px) rotate(2deg);
+    }
+    66% {
+        transform: translate(-50%, 82px) rotate(0);
+    }
+    72% {
+        transform: translate(-50%, 28px) rotate(6deg);
+    }
+    78% {
+        opacity: 1;
+        transform: translate(-38%, -5vh) rotate(14deg);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(110px, -120vh) rotate(28deg);
+    }
+}
+
+@keyframes rocketFlame {
+    0%, 58% {
+        opacity: 0;
+        transform: translateX(-50%) scaleY(0.3);
+    }
+    63% {
+        opacity: 0.75;
+        transform: translateX(-50%) scaleY(0.8);
+    }
+    68%, 91% {
+        opacity: 1;
+        transform: translateX(-50%) scaleY(1);
+    }
+    100% {
+        opacity: 0;
+        transform: translateX(-50%) scaleY(0.4);
+    }
+}
+
+@keyframes runwayGlow {
+    0%, 24% {
+        opacity: 0.35;
+    }
+    30%, 52% {
+        opacity: 0.62;
+    }
+    58%, 66% {
+        opacity: 1;
+        filter: drop-shadow(0 0 8px rgba(52, 199, 89, 0.45));
+    }
+    70%, 90% {
+        opacity: 1;
+        filter: drop-shadow(0 0 12px rgba(52, 199, 89, 0.55));
+    }
+    100% {
+        opacity: 0.2;
+    }
+}
+
+@keyframes launchCountdown {
+    0%, 48% {
+        content: "SYSTEMS CHECK";
+        opacity: 0.65;
+    }
+    49%, 55% {
+        content: "T - 3";
+        opacity: 1;
+    }
+    56%, 61% {
+        content: "T - 2";
+    }
+    62%, 67% {
+        content: "T - 1";
+    }
+    68%, 77% {
+        content: "LIFTOFF";
+        color: #ffffff;
+    }
+    78%, 100% {
+        opacity: 0;
+    }
+}
+
+@keyframes launchSmoke {
+    0%, 64% {
+        opacity: 0;
+        transform: translate(-50%, 0) scale(0.45);
+    }
+    70% {
+        opacity: 0.8;
+    }
+    86% {
+        opacity: 0.42;
+        transform: translate(calc(-50% + var(--smoke-x)), -28px) scale(1.8);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(calc(-50% + var(--smoke-x)), -52px) scale(2.4);
+    }
+}
+
+@keyframes introFadeOut {
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
 /* AMBIENT BACKGROUND & GRID */
 .home-backdrop {
     position: fixed;
@@ -479,8 +848,28 @@ section.hero-section {
     .portrait-glow,
     .portrait-frame,
     .float-chip,
-    .pulse-dot {
+    .pulse-dot,
+    .intro-runway,
+    .intro-rocket,
+    .intro-flame,
+    .intro-smoke span,
+    .intro-countdown::after,
+    .intro-content h1 {
         animation: none;
+    }
+
+    .intro-rocket {
+        top: 88px;
+        transform: translateX(-50%);
+    }
+
+    .intro-countdown::after {
+        content: "READY";
+        opacity: 0.7;
+    }
+
+    .portfolio-intro.is-exiting {
+        animation-duration: 0.01ms;
     }
 }
 

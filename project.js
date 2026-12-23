@@ -27,6 +27,7 @@ const curatedProjects = [
         tags: ["Streamlit", "Decision Tree", "CSV Scoring"],
         icon: "fa-solid fa-graduation-cap",
         theme: "theme-ai",
+        image: "codecliml.webp",
         homepage: "",
         html_url: "https://github.com/vishnu10121/scholarship-eligibility-prediction",
         updated_at: "2026-12-04T09:49:58Z"
@@ -92,6 +93,7 @@ const curatedProjects = [
         tags: ["Mock Interviews", "Resume AI", "Career Growth"],
         icon: "fa-solid fa-briefcase",
         theme: "theme-ai",
+        image: "ChatGPT Image Aug 2, 2025, 11_06_40 AM copy.png",
         homepage: "https://ai-career-copilot-m5j2.onrender.com/",
         html_url: "https://github.com/vishnu10121/AI_CAREER_COPILOT",
         updated_at: "2026-09-01T18:25:56Z"
@@ -105,6 +107,7 @@ const curatedProjects = [
         tags: ["Logic Puzzle", "Strategy", "Web Game"],
         icon: "fa-solid fa-calculator",
         theme: "theme-game",
+        image: "calculator.png",
         homepage: "https://reach-the-target-calculator.vercel.app/",
         html_url: "https://github.com/vishnu10121/reach-the-target-calculator-",
         updated_at: "2026-08-31T19:02:21Z"

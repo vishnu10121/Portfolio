@@ -12,6 +12,46 @@ function cancel() {
     }
 }
 
+function initPortfolioIntro() {
+    const intro = document.getElementById("portfolioIntro");
+    if (!intro || sessionStorage.getItem("vishnuPortfolioIntroSeen") === "true") return;
+
+    sessionStorage.setItem("vishnuPortfolioIntroSeen", "true");
+    intro.hidden = false;
+    document.body.classList.add("intro-active");
+
+    let exitTimer;
+    let cleanupTimer;
+    let isExiting = false;
+
+    const removeIntro = () => {
+        if (!intro.isConnected) return;
+        window.clearTimeout(cleanupTimer);
+        intro.removeEventListener("animationend", handleExitAnimation);
+        intro.remove();
+        document.body.classList.remove("intro-active");
+    };
+
+    const handleExitAnimation = (event) => {
+        if (event.target === intro && event.animationName === "introFadeOut") {
+            removeIntro();
+        }
+    };
+
+    const dismissIntro = () => {
+        if (isExiting) return;
+        isExiting = true;
+        window.clearTimeout(exitTimer);
+        intro.classList.add("is-exiting");
+        cleanupTimer = window.setTimeout(removeIntro, 600);
+    };
+
+    intro.addEventListener("animationend", handleExitAnimation);
+
+    const introDuration = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 1200 : 5200;
+    exitTimer = window.setTimeout(dismissIntro, introDuration);
+}
+
 // Close mobile dropdown automatically when clicking any nav link inside it
 document.querySelectorAll(".dropdown .links a").forEach((link) => {
     link.addEventListener("click", cancel);
@@ -108,3 +148,9 @@ window.addEventListener("load", () => {
     initScrollReveals();
     initPortraitTilt();
 });
+
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initPortfolioIntro, { once: true });
+} else {
+    initPortfolioIntro();
+}

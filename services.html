@@ -36,22 +36,32 @@
 </head>
 <body>
     <nav>
-    <div class="nav-container">
-        <div class="logo" onclick="window.location.href='index.html'" 
-     data-aos="zoom-in" data-aos-duration="1500">
-    VISHNU <span>RAJ</span>
-</div>
-        <div class="links">
-            <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100"><a href="index.html">Home</a></div>
-            <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="200"><a href="about.html">About</a></div>
-            <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="300"><a href="Skills.html">Skills</a></div>
-            <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="500"><a href="project.html">Projects</a></div>
-            <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="400"><a href="services.html" class="active">Certifications</a></div>
-            <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="500"><a href="contact.html">Contact</a></div>
-
-    </div>
-    <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
-</nav>
+        <div class="nav-container">
+            <div class="logo" onclick="window.location.href='index.html'" data-aos="zoom-in" data-aos-duration="900">
+                VISHNU <span>RAJ</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="900" data-aos-delay="50"><a href="index.html">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="900" data-aos-delay="100"><a href="about.html">About</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="900" data-aos-delay="150"><a href="Skills.html">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="900" data-aos-delay="200"><a href="project.html">Projects</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="900" data-aos-delay="250"><a href="services.html" class="active">Certifications</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="900" data-aos-delay="300"><a href="contact.html">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()" aria-label="Open menu"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="Skills.html">Skills</a>
+                <a href="project.html">Projects</a>
+                <a href="services.html">Certifications</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()" aria-label="Close menu"></i>
+            </div>
+        </div>
+    </nav>
 
 
     <section class="skills-section">
@@ -187,6 +197,7 @@
     </section>
 
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
     <script src="services.js"></script>
     <script>
         AOS.init({offset:0});
